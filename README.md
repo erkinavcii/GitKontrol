@@ -4,6 +4,8 @@ Bir klasördeki **tüm git repolarını tek ekranda** gösteren küçük bir Win
 
 Tek bir `.exe`, kurulum gerektirmez.
 
+**İndir:** [Son sürüm (GitKontrol.exe)](https://github.com/erkinavcii/GitKontrol/releases/latest)
+
 ## Özellikler
 
 ### Pull kontrolü
@@ -50,3 +52,6 @@ dotnet publish -c Release -o publish
 ```
 
 Çıktı: `publish\GitKontrol.exe` (tek dosya, yaklaşık 200 KB).
+
+## Lisans
+[MIT](LICENSE)
